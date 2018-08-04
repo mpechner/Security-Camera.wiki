@@ -41,3 +41,5 @@ Now assuming you have downloaded the image, the command to loadx the SD card is:
 More than likely, the SD will eventually die, you will pull the power too soon and corrupt the SD.  It is a simple reversal.
 `sudo dd bs=1m of=myproject_YYYYMMDD_HHMM.img if=/dev/rdisk6`
 
+# initial configuration
+At least at the start you need a monitor, keyboard and mouse.
