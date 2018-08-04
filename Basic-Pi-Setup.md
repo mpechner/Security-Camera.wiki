@@ -1,4 +1,4 @@
-This page is a summary of many other pages.  Honestly I did not screen capture running the Pi in UI mode and running the config.  But that is important for setting up wifi region, language, and keyboard.  Once that is done.  I use nmap to find the IP address for the evening.
+This page is a summary of many other pages.  Honestly I did not screen capture running the Pi in UI mode and running the config.  But that is important for setting up wifi region, language, and keyboard.  Once that is done.  I use nmap to find the IP address for the evening. Then use ssh to connect. Don't need to stink'n GUI's :-D
 
 ```
 michaels-MBP-2:dev mpechner$ sudo nmap 192.168.1.0/24
@@ -42,4 +42,25 @@ More than likely, the SD will eventually die, you will pull the power too soon a
 `sudo dd bs=1m of=myproject_YYYYMMDD_HHMM.img if=/dev/rdisk6`
 
 # initial configuration
-At least at the start you need a monitor, keyboard and mouse.
+At least at the start you need a monitor, keyboard and mouse. Then read this
+[https://www.raspberrypi.org/documentation/configuration/](https://www.raspberrypi.org/documentation/configuration/) To get language, keyboard and wifi region set up.  
+
+I do not know if it was the version, or it was late and I was tired, but the pi seemed to not configure the network on the ethernet cable until I did this.
+
+# The First commands
+Here is where we update the image and remove the swap.  The issue with SD cards is that they are consumables.  They do wear out.
+
+* passwd 
+  * change the password from raspberry.   Basic security.
+* Update the OS
+  * sudo apt-get update
+  * sudo apt-get dist-upgrade
+  * sudo rpi-upgrade
+* Turn off swap to save wear and tear on SD
+  * sudo swapoff -a
+  * sudo update-rc.d -f dphys-swapfile remove
+  * sudo rm /var/swap
+
+# About Done With Setup
+BACK IT UP!
+You know have a basic image for use with other projects.
