@@ -8,5 +8,5 @@ Of course choose the breadboard of your choice:
 https://www.adafruit.com/product/239
 
 On a first pass, I love these, 
-![Adafruit Proto Board](https://github.com/mpechner/Security-Camera/wiki/images/Adafruit_proto.jpg)
+![Adafruit Proto Board](https://github.com/mpechner/Security-Camera/wiki/images/Adafruit_proto.jpg )
 https://www.adafruit.com/product/591 since they are very high quality and map 1:1 to your bread board, since that is what they are.
