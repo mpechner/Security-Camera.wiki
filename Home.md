@@ -13,3 +13,14 @@ Since this is a Pi, so not need to use a simple single process.  One process to 
 
 I will be testing both the basic and IR camera. Will test PIR as well as ultrasonic.  Lidar would be fun, but those are a bit costly.
 
+The basics for getting this going is simple.
+* Prototyping setup
+* pir sensor setup 
+  * [https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio](https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio)
+* Pi Camera
+  * https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/4
+* AWS account setup
+* AWS S3 Basics
+* AWS Boto3 python to push image
+* 
+  
