@@ -23,8 +23,9 @@ PORT     STATE SERVICE
 Nmap done: 256 IP addresses (10 hosts up) scanned in 13.91 seconds
 ```
 # Load the Image - OSX Specific
-##List the drives
+## List the drives
 ```
+diskutil list
 /dev/disk0 (internal):
    #:                       TYPE NAME                    SIZE       IDENTIFIER
    0:      GUID_partition_scheme                         1.0 TB     disk0
