@@ -17,7 +17,8 @@ The basics for getting this going is simple.
 * Prototyping setup
 * pir sensor setup 
   * [https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio](https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio)
-* Pi Camera
+* Pi Camera - not the IR
+  * if you connect the IR camera module you will get errors. Will add instructions for the IR camera later
   * https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/4
 * AWS account setup
 * AWS S3 Basics
