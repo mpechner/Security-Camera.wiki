@@ -42,6 +42,8 @@ Now assuming you have downloaded the image, the command to loadx the SD card is:
 More than likely, the SD will eventually die, you will pull the power too soon and corrupt the SD.  It is a simple reversal.
 `sudo dd bs=1m of=myproject_YYYYMMDD_HHMM.img if=/dev/rdisk6`
 
+I cannot stress this enough.  After you make a backup, restore to a different microSD and test it.  I have had the imaging be bad.  Maybe pulled the card from the Pi too soon, the shutdown had not really completed.  Have trashed what ended up being the one working image.  Putting the project away for a few days, pissed off at my own stupidity.  Because I keep notes on he commands run, recreated the work.
+
 # initial configuration
 At least at the start you need a monitor, keyboard and mouse. Then read this
 [https://www.raspberrypi.org/documentation/configuration/](https://www.raspberrypi.org/documentation/configuration/) To get language, keyboard and wifi region set up.  
