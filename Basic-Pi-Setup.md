@@ -61,6 +61,10 @@ Here is where we update the image and remove the swap.  The issue with SD cards 
   * sudo update-rc.d -f dphys-swapfile remove
   * sudo rm /var/swap
 
+# MISC notes
+You see in the project I have a basic vimrc - put into your home directory as /home/pi/.vimrc
+Unless you like nano, add the following line to /home/pi/.bashrc file
+`export EDITOR=vi`
 # About Done With Setup
 BACK IT UP!
 You know have a basic image for use with other projects.
