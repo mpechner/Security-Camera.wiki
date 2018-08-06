@@ -15,12 +15,16 @@ I will be testing both the basic and IR camera. Will test PIR as well as ultraso
 
 The basics for getting this going is simple.
 * Prototyping setup
+* AWS setup
+  * There are plenty of resources on how to this.
+  * Create your AWS root account. I would recommend if possible, an email different from the email used for shopping.
+  * Create an admin user.  This is your primary user.  You never use the root account.
+  * Create a user that only has S3 full access. For better security learn how to create a custom policy that allows write only access to an existing bucket.  No console access required for this user.
+  * Create the PRIVATE bucket. Make sure you have at least AWS-256 at rest security.  Add cloudtrail, object level monitoring.  Use Cloudwatch if you want.
+  * For the console access accounts, load Authy and turn on 2FA.
 * pir sensor setup 
   * [https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio](https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio)
 * Pi Camera - not the IR
   * if you connect the IR camera module you will get errors. Will add instructions for the IR camera later
   * https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/4
-* AWS account setup
-* AWS S3 Basics
-* AWS Boto3 python to push image
   
