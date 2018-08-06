@@ -1,5 +1,9 @@
 I am a big fan of Adafruit. What she sells is tested, documented, and the documentation will still be available long after she stops selling the product. You will pay more than you do from other sources, but for beginners, the tutorials and code provided makes all the difference in the world. Unless you like reading datasheets instead of getting the led to blink.
 
+PIR sensors are pretty much the same.  Track if yours is 3.3V or 5V. How the sensitivity is adjusted can be jumpers like this one or a adjustable resistor.  https://www.parallax.com/product/555-28027
+
+![](https://www.parallax.com/sites/default/files/styles/mid-sized-product/public/555-28027_1.png?itok=VGInA5Js)
+
 This makes prototyping on the Pi easier:
 ![Adafruit cobbler](https://github.com/mpechner/Security-Camera/wiki/images/Adafruit_pi_cobbler.jpg)
 https://www.adafruit.com/product/2028
