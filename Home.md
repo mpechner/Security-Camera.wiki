@@ -23,5 +23,4 @@ The basics for getting this going is simple.
 * AWS account setup
 * AWS S3 Basics
 * AWS Boto3 python to push image
-* 
   
