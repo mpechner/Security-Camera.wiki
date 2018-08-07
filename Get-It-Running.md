@@ -10,7 +10,7 @@ Here is what I rewd to get the systemd service file configured and learned the c
 
 * https://askubuntu.com/questions/919054/how-do-i-run-a-single-command-at-startup-using-systemd
 * https://www.freedesktop.org/software/systemd/man/systemd.service.html
-( https://github.com/jirihnidek/daemon
+* https://github.com/jirihnidek/daemon
 
 Make sure you change the bucket name in security-camera.service
 
