@@ -8,7 +8,8 @@ I am a big fan of Adafruit. What she sells is tested, documented, and the docume
   * It was easier for me to run an ethernet cable from my switch that does Power Over Ethernet(POE). Just watch how you have it.  By default the voltage is 48V.  That will let the blue smoke out.
 
 # Prototyping
-
+Raspberry Pi Console Cable: https://www.adafruit.com/product/954
+  * For those who do not need a stinking GUI even for initial setup.
 Male Male Jumper Wires: https://www.adafruit.com/product/759
 
 PIR sensors are pretty much the same.  Track if yours is 3.3V or 5V. How the sensitivity is adjusted can be jumpers like this one or a adjustable resistor.  https://www.parallax.com/product/555-28027
