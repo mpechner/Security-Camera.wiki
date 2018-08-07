@@ -1,4 +1,4 @@
-This page is a summary of many other pages.  Honestly I did not screen capture running the Pi in UI mode and running the config.  But that is important for setting up wifi region, language, and keyboard.  Once that is done.  I use nmap to find the IP address for the evening. Then use ssh to connect. Don't need to stink'n GUI's :-D
+This page is a summary of many other pages.  Honestly I did not screen shot raspi-config.  Raspi-config is important for setting up wifi region, language, and keyboard.  Once that is done.  I use nmap to find the IP address for the evening. Then use ssh to connect. Don't need to stink'n GUI's :-D
 
 ```
 michaels-MBP-2:dev mpechner$ sudo nmap 192.168.1.0/24
@@ -35,14 +35,14 @@ diskutil list
 ```
 You will see your SD card.  Make note of its device, ex. /dev/disk6.  It is probably mounted and you will see the icon on the desktop.  Now to unmount it. `sudo diskutil unmountDisk  /dev/disk6` you will see the icon disappear. 
 
-Now assuming you have downloaded the image, the command to loadx the SD card is:
+Assuming you have downloaded the image, the command to load the SD card is:
 `sudo dd bs=1m if=2018-04-18-raspbian-stretch.img of=/dev/rdisk6` Notice the device is rdisk, not disk.  Raw character device, not the block device. This can take a while, minutes.
 
 ## make your backups.
 More than likely, the SD will eventually die, you will pull the power too soon and corrupt the SD.  It is a simple reversal.
 `sudo dd bs=1m of=myproject_YYYYMMDD_HHMM.img if=/dev/rdisk6`
 
-I cannot stress this enough.  After you make a backup, restore to a different microSD and test it.  I have had the imaging be bad.  Maybe pulled the card from the Pi too soon, the shutdown had not really completed.  Have trashed what ended up being the one working image.  Putting the project away for a few days, pissed off at my own stupidity.  Because I keep notes on he commands run, recreated the work.
+I cannot stress this enough.  After you make a backup, restore to a different microSD and test it.  I have made bad images.  Maybe pulled the card from the Pi too soon, the shutdown had not really completed.  Have trashed what ended up being the one working image. Putting the project away for a few days, pissed off at my own stupidity.  Because I keep notes on he commands I run, I can recreate the work.
 
 # initial configuration
 At least at the start you need a monitor, keyboard and mouse. Then read this
@@ -68,7 +68,6 @@ Here is where we update the image and remove the swap.  The issue with SD cards 
 You see in the project I have a basic vimrc - put into your home directory as /home/pi/.vimrc
 Unless you like nano, add the following line to /home/pi/.bashrc file
 `export EDITOR=vi`
-
 
 # About Done With Setup
 BACK IT UP!
