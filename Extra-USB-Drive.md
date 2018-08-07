@@ -30,5 +30,5 @@ Edit `/etc/fstab` and add the following entry:
 
 `/dev/sda1  /mnt/cameraimages          ext4    defaults,noatime  0       1`
 
-So it will be remounted each time the Pi is powered on.
+So it will be remounted each time the Pi boots.
 
