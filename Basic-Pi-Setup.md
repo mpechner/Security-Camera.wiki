@@ -56,9 +56,9 @@ Here is where we update the image and remove the swap.  The issue with SD cards 
 * passwd 
   * change the password from raspberry.   Basic security.
 * Update the OS
+  *  According to feedback from Adafruit, rpi-update and dist-upgrade is not longer the proper method to update the images.
   * sudo apt-get update
-  * sudo apt-get dist-upgrade
-  * sudo rpi-upgrade
+  * sudo apt-get upgrade
 * Turn off swap to save wear and tear on SD
   * sudo swapoff -a
   * sudo update-rc.d -f dphys-swapfile remove
