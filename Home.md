@@ -20,7 +20,8 @@ The basics for getting this going is simple.
   * For the console access accounts, load Authy or Google Authenticator and turn on 2FA.
 * pir sensor setup 
   * [https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio](https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio)
-* Pi Camera - not the IR
-  * If you connect the IR camera module you will get errors. Will add instructions for the IR camera later
+* Pi Camera
   * https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/4
-  
+* Notification when image is pushed to S3
+  * https://docs.aws.amazon.com/AmazonS3/latest/dev/ways-to-add-notification-config-to-bucket.html
+  * This is quick and dirty if you are familiarly with AWS services.  Took me under an hour to find the right page and get it set up.
