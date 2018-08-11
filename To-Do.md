@@ -2,5 +2,6 @@
 * DONE - Get IR Camera Working - not a todo, was a bad camera
 * connect a TTL camera. Higher quality night images.  
 * DONE - AWS S3 put event trigger an alert via AWS SNS
+* Send SNS message from Lambda so that it is not a complex json message S3 sends to SNS
 * Use S3 security policy that is write only and cannot create buckets.
 * Document Raspi-config
